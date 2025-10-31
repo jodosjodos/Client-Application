@@ -1,0 +1,136 @@
+/* Notifications Page Styles */
+.notifications-container h1 {
+  color: #333;
+  margin-bottom: 32px;
+  font-size: 32px;
+}
+
+.notifications-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.notification-item {
+  background: #fffefe;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  position: relative;
+}
+
+.notification-item:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  transform: translateX(4px);
+}
+
+.notification-item.unread {
+  background: #f0fdf4;
+  border-left: 4px solid #01c156;
+}
+
+.notification-item.read {
+  opacity: 0.7;
+}
+
+.notification-icon {
+  font-size: 32px;
+  flex-shrink: 0;
+}
+
+.notification-content {
+  flex: 1;
+}
+
+.notification-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 8px;
+  gap: 16px;
+}
+
+.notification-header h3 {
+  color: #333;
+  font-size: 18px;
+  margin: 0;
+  font-weight: 600;
+}
+
+.notification-time {
+  color: #666;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.notification-content p {
+  color: #666;
+  margin: 0;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+.unread-indicator {
+  width: 12px;
+  height: 12px;
+  background: #01c156;
+  border-radius: 50%;
+  flex-shrink: 0;
+  align-self: center;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.no-notifications {
+  background: #fffefe;
+  border-radius: 12px;
+  padding: 80px 40px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.no-notifications .icon {
+  font-size: 64px;
+  display: block;
+  margin-bottom: 16px;
+  opacity: 0.5;
+}
+
+.no-notifications p {
+  color: #999;
+  font-size: 18px;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .notification-item {
+    padding: 16px;
+  }
+
+  .notification-icon {
+    font-size: 24px;
+  }
+
+  .notification-header {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .notification-time {
+    white-space: normal;
+  }
+}

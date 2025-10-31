@@ -1,0 +1,167 @@
+/* Savings Page Styles */
+.savings-container h1 {
+  color: #333;
+  margin-bottom: 32px;
+  font-size: 32px;
+}
+
+.balance-card {
+  background: linear-gradient(135deg, #01c156 0%, #00da90 100%);
+  color: #fffefe;
+  border-radius: 16px;
+  padding: 40px;
+  margin-bottom: 32px;
+  box-shadow: 0 8px 24px rgba(1, 193, 86, 0.3);
+  text-align: center;
+}
+
+.balance-label {
+  font-size: 16px;
+  opacity: 0.9;
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+
+.balance-amount {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.account-number {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.transaction-form-card {
+  background: #fffefe;
+  border-radius: 12px;
+  padding: 32px;
+  margin-bottom: 32px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.tabs {
+  display: flex;
+  gap: 0;
+  margin-bottom: 24px;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.tab {
+  flex: 1;
+  padding: 12px 24px;
+  background: transparent;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  color: #666;
+  cursor: pointer;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.tab.active {
+  color: #01c156;
+}
+
+.tab.active::after {
+  content: "";
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: #01c156;
+}
+
+.transaction-history {
+  background: #fffefe;
+  border-radius: 12px;
+  padding: 32px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.transaction-history h2 {
+  color: #333;
+  margin-bottom: 24px;
+  font-size: 24px;
+}
+
+.transactions-table {
+  overflow-x: auto;
+}
+
+.transactions-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.transactions-table th,
+.transactions-table td {
+  padding: 16px;
+  text-align: left;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.transactions-table th {
+  background: #f9f9f9;
+  color: #666;
+  font-weight: 600;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+.transactions-table td {
+  color: #333;
+  font-size: 14px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.badge.deposit {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.badge.withdrawal {
+  background: #ffebee;
+  color: #c62828;
+}
+
+.badge.status {
+  background: #e3f2fd;
+  color: #1565c0;
+}
+
+.positive {
+  color: #01c156 !important;
+  font-weight: 600;
+}
+
+.negative {
+  color: #ff6b6b !important;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .balance-amount {
+    font-size: 36px;
+  }
+
+  .transactions-table {
+    font-size: 12px;
+  }
+
+  .transactions-table th,
+  .transactions-table td {
+    padding: 12px 8px;
+  }
+}
